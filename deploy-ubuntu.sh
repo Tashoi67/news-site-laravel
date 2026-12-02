@@ -17,7 +17,7 @@ export COMPOSER_ALLOW_SUPERUSER=1
 
 echo "=== 1. Устанавливаю nginx, PHP, PostgreSQL, Composer ==="
 apt-get update
-apt-get install -y nginx php-fpm php-pgsql php-mbstring php-xml php-curl php-zip php-intl unzip git composer postgresql
+apt-get install -y nginx php-fpm php-pgsql php-mbstring php-xml php-curl php-zip php-intl unzip git composer postgresql rsync
 
 echo "=== 2. Запускаю PostgreSQL и создаю базу $DB_NAME ==="
 service postgresql start
